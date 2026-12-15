@@ -72,6 +72,18 @@
     "spotify:track:1t1Hkryk8TxBIH44wr0zFb"
    ]
   },
+  "armenmiran": {
+   "date": "2026-12-15",
+   "name": "Armen Miran",
+   "sources": [
+    "similar"
+   ],
+   "uris": [
+    "spotify:track:5yK0lEffT7BqplloPOrg2g",
+    "spotify:track:1Dehirix03oByy4HqoFCmQ",
+    "spotify:track:167aTW6TpUCW71oXKOJC9G"
+   ]
+  },
   "asura": {
    "date": "2026-11-09",
    "name": "Asura",
@@ -312,6 +324,18 @@
     "spotify:track:6U9tIOBCjLgxXXf3YiYxUH"
    ]
   },
+  "electricuniverse": {
+   "date": "2026-12-15",
+   "name": "Electric Universe",
+   "sources": [
+    "similar"
+   ],
+   "uris": [
+    "spotify:track:5PTwd54TX8VWHOD2UgR32f",
+    "spotify:track:3ctHq3dW1l745lpETPyWe2",
+    "spotify:track:5Y5N4hXy9cb1uBXpTbcwUR"
+   ]
+  },
   "entheogenic": {
    "date": "2026-11-09",
    "name": "Entheogenic",
@@ -444,6 +468,18 @@
     "spotify:track:1vx4P2MGJdoWmjVngpFf7E"
    ]
   },
+  "jodywisternoff": {
+   "date": "2026-12-15",
+   "name": "Jody Wisternoff",
+   "sources": [
+    "similar"
+   ],
+   "uris": [
+    "spotify:track:3SC7VCQyRVbP2H8j7rRjQk",
+    "spotify:track:2PZdZJCcKJ82mXN90CGGz0",
+    "spotify:track:6iAZMSMZsHhDlAbVFW5cy5"
+   ]
+  },
   "kaminanda": {
    "date": "2026-10-31",
    "name": "Kaminanda",
@@ -551,6 +587,16 @@
     "spotify:track:1318CQB06HhAQTw9meQSuO"
    ]
   },
+  "ludmilla": {
+   "date": "2026-12-15",
+   "name": "Ludmilla",
+   "sources": [
+    "similar"
+   ],
+   "uris": [
+    "spotify:track:2pw0P04KK7QHInJZR3J9fr"
+   ]
+  },
   "manchosounds": {
    "date": "2026-11-02",
    "name": "MANCHO sounds",
@@ -573,6 +619,18 @@
     "spotify:track:2VleguPKhalS3zSewoTTX8",
     "spotify:track:3Wm8GV1UOAYagLTiGP39xZ",
     "spotify:track:7BgGiBQaTuqdxtRdaO8uYJ"
+   ]
+  },
+  "masaladosa": {
+   "date": "2026-12-15",
+   "name": "Masaladosa",
+   "sources": [
+    "similar"
+   ],
+   "uris": [
+    "spotify:track:4zO5a5LjEANu25eTpnYZXi",
+    "spotify:track:35dTstA8yb2TWvxo2UWZFp",
+    "spotify:track:2B3XgMnj2NpI4l3Ile1Yyx"
    ]
   },
   "mcfokus": {
@@ -1053,6 +1111,18 @@
     "spotify:track:36YXSRhAOijeCwzFu50cRn"
    ]
   },
+  "vibetribe": {
+   "date": "2026-12-15",
+   "name": "Vibe Tribe",
+   "sources": [
+    "similar"
+   ],
+   "uris": [
+    "spotify:track:1EyyWZCWGx9GwkCSV9asHu",
+    "spotify:track:2CGxoB2bqwH9VTFjcLozNi",
+    "spotify:track:02318OBvyJjAhvkFUonS1K"
+   ]
+  },
   "vibrasphere": {
    "date": "2026-11-09",
    "name": "Vibrasphere",
@@ -1123,6 +1193,16 @@
     "spotify:track:2AACF7qh9u5qWxxLyHhwSd",
     "spotify:track:6nPpCVYvtAPLeu3KySLDrK"
    ]
+  },
+  "zeb": {
+   "date": "2026-12-15",
+   "name": "Zeb",
+   "sources": [
+    "similar"
+   ],
+   "uris": [
+    "spotify:track:4KUlZ8FLZ5Mor3EH47zxuS"
+   ]
   }
  },
  "mbid": {
@@ -1137,6 +1217,7 @@
   "alextype": "4f6992e8-780a-41c5-a2ec-7c35d7809991",
   "ambyion": "58ca5239-c8fe-4b51-9c50-d46859554c93",
   "anamsound": null,
+  "ancestralelephants": "fcf695d4-edd9-4f99-95a3-dcd78a1ed6eb",
   "andresmatheus": "ca8fda15-2c2b-4f77-8cb2-5d8db0cf08aa",
   "antennae": "a16dff77-0022-4be2-ad68-ca0a35833126",
   "arboreal": "65a30e8b-73d6-4a0b-834a-738fbcf64120",
@@ -1154,6 +1235,7 @@
   "biggigantic": "f6c003f9-4aae-40ce-8e4c-112d9a1b140c",
   "billyesteban": "7b05d84e-565e-42b9-a963-3e29e8669251",
   "birdofprey": "f42d2a84-3d19-4e81-a92e-7a6dccd6ae61",
+  "blazy": "d7fe6337-c128-48b4-91ef-afc4287918f1",
   "bluetech": "54980b39-7dea-4e2b-8b1f-21322a464ef5",
   "blvze": "c4d0dbec-5a2f-48fb-be3e-b19e5235305c",
   "borne": "6aa94697-6e30-43ab-8499-d8b2d3cdad40",
@@ -1161,6 +1243,7 @@
   "bushbaby": "fbd0e178-9f59-4ac3-862b-d2c60f349b13",
   "buvu": "0766b270-b4a5-4413-8ba5-1555a1f9e2dd",
   "bvnquet": "c7dc64c9-a377-4a8c-a2d5-4b24d9f62dec",
+  "byronmetcalf": "a7b45536-bff3-4e31-b5f7-331702112809",
   "califato34": "72ce04ce-3871-4743-b400-7bbd9f6a23eb",
   "chantressseba": "8b8688fd-b2a2-45a6-98f3-0f0122e2f6da",
   "chloepalmer": null,
@@ -1176,6 +1259,7 @@
   "desertdwellers": "a933a8ba-54b3-42d8-b2d8-a5fc5405d015",
   "devaruna": "3b72edb8-c878-4b49-b839-118c3e2049b8",
   "deyadova": "4c7307ab-435a-4c3b-8c50-b63296ef38bc",
+  "didacte": "e1caec6d-79f0-4706-a4a2-c1047bde9c8f",
   "dimondsaints": "1fa5ba11-f97a-489d-9f79-2a4f77c19487",
   "djtazrashid": "3a6dd4a9-1d88-4b60-a24c-7e1b69d51b13",
   "dto": "e9961744-2c4c-4328-bf5d-576a151e724f",
@@ -1187,6 +1271,7 @@
   "eranhersh": "7ce997cb-9390-4afa-bd87-f3e08e645ecb",
   "ethnoelectronica": null,
   "evanhatfield": "8a5fd8f5-1846-4070-bb18-8a8ea57c5802",
+  "faders": "8d201975-dd39-4f73-a485-d7798f055936",
   "farbwende": "1aea3bfe-99e0-43d2-8892-acd11890979c",
   "fearstbeats": "7a9a74d7-44ba-42f5-8308-7eaa93e075b2",
   "ferrofluid": "a5e737b7-7233-4761-b01e-75b32e4e5edf",
@@ -1198,24 +1283,30 @@
   "genish": "2dc8a424-11cb-46d5-92ff-8a3f223ef115",
   "gidge": "8c238275-9625-4f37-ac15-9e02a6dc8888",
   "gilieidelson": "fdee16dd-d7e5-474a-bef6-9ce47789fd82",
+  "goldcap": "5c5c342b-a344-4522-9574-9ee86e446652",
   "gregorsalto": "35170db9-c817-4783-b923-e5b4dd527a6c",
   "greycode": "7e509567-cf10-4db4-84d3-81ccbb595e2c",
   "griz": "c62327d3-df81-46ce-bd94-5bd3040f8699",
   "groovenomada": null,
   "grossomoddo": "484fd5f8-58ba-426c-857a-5d9e01424d84",
   "hamdi": "b716c12c-72e5-417e-b97b-7ade2bdb5030",
+  "hnny": "1292fb51-2c42-4c3e-b726-7e8cf0d51715",
   "iddaziz": "0527afbe-1c7c-4248-962f-e4f185d91be6",
   "iskrastrings": "8046ede9-a235-4eee-9a5f-549dcb477155",
   "islandman": "dfa9708f-d04e-4570-bd88-efff20b0da29",
+  "jakare": "a95009c1-23c5-49ef-86b8-2cf3cecba26c",
   "janaxpacha": "b02b589e-ea54-4e5a-aba9-85e00277afdc",
   "jarlflamar": "83206aec-a059-4a23-ad0c-5540ef1c2c91",
+  "jbalvin": "5bdeb32d-56a5-4b6d-a768-264101fa0a0a",
   "jesseklein": "a4dab5ea-9d6b-477f-9314-764839d97521",
   "joezi": "9f8b084d-604f-4006-bc6b-0ae8eb199e87",
   "jonahkest": null,
   "joncasey": "49172de5-c339-4708-ad8c-68fe075034e4",
   "jpool": "eee78f04-c734-4ced-a99f-f81e9d55f835",
+  "jugurtha": "11e88b75-d62a-4317-a1c0-504cabc9204c",
   "kalyascintilla": "d5e3296d-085d-447e-9b2b-0877ff815aa4",
   "kapchiz": "7c50b43d-2db1-491a-93b8-90c70046f139",
+  "karolconka": "b3f4d9ea-8f7d-408c-9c5f-061e7ef9be46",
   "kellyboesch": "3afe4478-1f99-4116-98eb-565fcaffa5be",
   "khaikhan": null,
   "kiasmos": "3252542b-98a7-48ba-9861-7a612b16c227",
@@ -1239,6 +1330,7 @@
   "mestiza": "787549fa-293c-4e4e-8e5f-e94f87d63ae8",
   "mfinity": "3a9b5a9b-a44b-4738-8b2e-4a41cbe29b81",
   "mindex": "12ae2427-b998-4187-8eb4-2721e59ce19a",
+  "mirkoboni": "a22e7181-e233-49d2-8d49-a0443107e8d5",
   "mixwell": "b74b0e07-25ef-4493-b2ba-7258effc3eed",
   "monty": null,
   "moontricks": "23fc6dff-c119-432e-b9e8-2f712a0bdd6d",
@@ -1247,14 +1339,17 @@
   "mph": "59fb9339-0065-42e9-8c2c-110c9f7eb863",
   "mysticstate": "147a5aa3-bdff-4da5-b955-b3519d876ba1",
   "mythm": "68d73b2b-b75e-4195-a596-07e93d0924d0",
+  "nicolacruz": "913ed87d-3b1e-48b8-a3a1-a0377c959b83",
   "nimino": "e4f6a122-099e-4ced-9efe-f46da2a790fb",
   "nizhoni": "bed45d7f-80be-4205-9fb2-064829cc5233",
   "nueq": "9017919a-2ff0-47b3-95cf-716abc2a8021",
   "nyrus": "c46ddcdb-bde4-4af5-bd08-f33e5aab4657",
   "olafurarnalds": "6655955b-1c1e-4bcb-84e4-81bcd9efab30",
+  "olivergil": "9ced25ce-8fff-4152-b1ad-bd1508d610c6",
   "omary": "bfdc4ecc-5f66-4199-9a50-3d36687e19c2",
   "omergonenhaela": null,
   "omiki": "fa6ce5aa-14e8-4dc3-bd41-a56ed7708b75",
+  "omrismadar": "be8dd279-cc09-4362-86e2-936bf25efc58",
   "pablofierro": "d2a6fadb-f2e8-413d-906a-ad51f7bd66e1",
   "panbeats": null,
   "pauza": "20046abe-49f0-435d-b7b4-c20d7f0269bc",
@@ -1263,6 +1358,7 @@
   "peppecitarella": "c8b7a65a-f7b4-4bbf-8ca8-7d62a4e5f102",
   "pere": null,
   "peterpower": "2c4453a2-070e-4043-b439-fa21cbedabc8",
+  "pettra": "fa59c4a6-6605-4c83-ae21-032b1d0dd66c",
   "phoria": "42775679-dbc0-421c-b63b-9119ed42c91e",
   "populous": "e1ce2605-8406-4933-b7d8-89e106e3b6ed",
   "privas": "e37b8d8f-5d2d-471d-b49a-cd5facc61581",
@@ -1271,11 +1367,18 @@
   "ramdass": "76ba5dd7-3064-48cd-b3e0-ac4d68bdd0e8",
   "rexalted": "11f7dc14-5722-434e-984c-d1a0e8e33b59",
   "richardgrey": "45e1cf3c-33e7-4fc1-b033-eb0907c4db6a",
+  "rishiharshil": "c9c87c48-f863-4079-99ed-776790fb1cb0",
+  "risingappalachia": "93aaaeb2-bd6a-48dd-9302-ad99555ba1f8",
   "rivalconsoles": "803f2853-7e3e-4dff-96a7-9f77b5f56de5",
   "robotkoch": "7afac455-1d9e-4439-a971-674653231e1f",
+  "rodrigocuevas": "b095bad2-743f-4e45-a123-c58704214574",
+  "royalphilharmonicorchestra": "299597ae-3a20-4bf1-973e-03704af69f6b",
   "rubychase": "cb9d0a75-400a-4a2e-be5f-e85526b55226",
   "sabo": "6202d2ac-1b90-4764-9d91-c0ba6d3bab2b",
   "safar": "924fbf68-bfa7-4c79-9253-97190fc9e50a",
+  "sage808": null,
+  "sagiabitbul": "8f67b05c-e741-4b74-8819-b044d4661ea0",
+  "sahale": "f6e67391-5280-4e17-a78d-cbd5a67b9cb6",
   "sateyed": "d72c1e76-208b-4714-9bb9-f03b1e6f7aed",
   "scottnice": "0da3b68f-758f-4d83-bfef-6e6ba5cf4312",
   "scrufizzer": "c0ae1f19-dab7-40fa-9c1b-7f1132f33929",
@@ -1283,6 +1386,7 @@
   "shaitsabari": null,
   "shamansdream": "4d639eff-96a4-4029-887a-a6ad28b96d64",
   "sharethelight": null,
+  "shrii": "f1d326f7-de4e-4c47-b822-6eb87f893645",
   "sicovox": null,
   "silvanodelgado": "241cc730-3c85-4ad6-9cfa-29c7ed9ce2a7",
   "skepta": "38474d18-9204-4f60-a137-1fcc6750b869",
@@ -1300,19 +1404,25 @@
   "sublab": "d963619d-0a49-4c91-94d7-1f49f48b9355",
   "suray": "82675fee-82ed-417a-a91a-6d806a2123f0",
   "swomp": "b7d2879c-fb1c-44c8-bf90-967f4d2d2347",
+  "taches": "554446df-1cb2-43b8-9db3-29a773fac5b9",
   "tahum": "af89a29e-b358-43cc-b3e8-206a820be49e",
   "tebra": "4995b8c1-b533-48f6-b33e-3559a361f7de",
   "terra": null,
   "thegreatmedicineshow": "adaf1d32-15f6-42dd-af13-eeed1d077c2f",
+  "thespyfromcairo": "79ea02de-c494-44d9-a0dc-aad2c15a23a9",
   "theviolinsoftheworld": null,
   "thornato": "6a599fc4-991b-43d5-9355-12f58191a739",
   "timschaufert": "359b5f11-4f96-43f7-8bfa-53786c104e80",
   "tinlicker": "2d098124-cb9d-4e80-992f-47e47c405452",
+  "tribaldance": "f25495c8-5eb7-4323-b817-aa184f778e82",
   "trinixremix": "2151fbe2-29cb-491b-9470-3d28aae87e85",
+  "tropkillaz": "b2152f2d-c2c6-46fa-b3cf-44055c2c86af",
   "tropo": "8f9d785a-022a-43eb-a2a0-22eb1966c599",
   "truth": "bfad21ad-c2fa-47f2-8d12-d9f9da8bbff1",
   "twerkaba": null,
   "twolanes": "3f808f31-4631-43f4-81b7-c98594744421",
+  "uki": "e7e77a22-eec5-4010-af58-569b2e30bc7a",
+  "uriatsur": null,
   "vermontbr": null,
   "vesky": "645ab9c0-9b93-4c12-ba28-9677454b8b23",
   "vicenteamigo": "6df45204-f43d-46b5-90f9-b908534e8ed4",
@@ -1475,6 +1585,10 @@
   {
    "added": 9,
    "date": "2026-12-08"
+  },
+  {
+   "added": 7,
+   "date": "2026-12-15"
   }
  ],
  "seed_last_used": {
@@ -1489,10 +1603,11 @@
   "akriza": "2026-11-09",
   "alchemysound": "2026-10-31",
   "alexserra": "2026-11-02",
-  "alextype": "2026-12-08",
+  "alextype": "2026-12-15",
   "amanati": "2026-10-31",
   "ambyion": "2026-12-08",
   "anamsound": "2026-11-16",
+  "ancestralelephants": "2026-12-15",
   "andresmatheus": "2026-12-01",
   "antennae": "2026-11-09",
   "arboreal": "2026-11-16",
@@ -1513,23 +1628,25 @@
   "besvendsen": "2026-11-24",
   "biggigantic": "2026-11-16",
   "billyesteban": "2026-11-24",
-  "birdofprey": "2026-12-08",
+  "birdofprey": "2026-12-15",
   "blaudiss": "2026-10-31",
+  "blazy": "2026-12-15",
   "bloomurian": "2026-10-31",
-  "bluetech": "2026-12-08",
+  "bluetech": "2026-12-15",
   "blvze": "2026-11-02",
   "borne": "2026-11-02",
   "bronzesun": "2026-11-09",
   "bushbaby": "2026-12-01",
   "buvu": "2026-12-08",
   "bvnquet": "2026-12-08",
+  "byronmetcalf": "2026-12-15",
   "cafedeanatolia": "2026-10-31",
   "califato34": "2026-11-24",
   "cesco": "2026-10-31",
   "chantressseba": "2026-11-02",
   "chloepalmer": "2026-11-09",
   "clozee": "2026-11-02",
-  "congi": "2026-12-08",
+  "congi": "2026-12-15",
   "connectchocolate": "2026-11-16",
   "contra": "2026-10-31",
   "cubicolor": "2026-11-24",
@@ -1542,6 +1659,7 @@
   "desertdwellers": "2026-11-09",
   "devaruna": "2026-11-16",
   "deyadova": "2026-11-02",
+  "didacte": "2026-12-15",
   "dimondsaints": "2026-11-16",
   "djtazrashid": "2026-11-09",
   "dto": "2026-11-02",
@@ -1555,6 +1673,7 @@
   "eranhersh": "2026-11-09",
   "ethnoelectronica": "2026-12-08",
   "evanhatfield": "2026-12-08",
+  "faders": "2026-12-15",
   "farbwende": "2026-11-16",
   "fearstbeats": "2026-11-24",
   "ferrofluid": "2026-12-08",
@@ -1566,28 +1685,34 @@
   "genish": "2026-11-09",
   "gidge": "2026-12-01",
   "gilieidelson": "2026-11-02",
+  "goldcap": "2026-12-15",
   "gregorsalto": "2026-12-01",
   "greycode": "2026-11-16",
   "griz": "2026-12-01",
-  "groovenomada": "2026-12-08",
+  "groovenomada": "2026-12-15",
   "grossomoddo": "2026-11-09",
   "hamdi": "2026-11-02",
+  "hnny": "2026-12-15",
   "hugel": "2026-10-31",
   "iddaziz": "2026-11-02",
   "irenees": "2026-10-31",
   "iskrastrings": "2026-11-24",
   "islandman": "2026-11-02",
   "iyakuh": "2026-10-31",
+  "jakare": "2026-12-15",
   "janaxpacha": "2026-11-09",
   "jarlflamar": "2026-11-24",
+  "jbalvin": "2026-12-15",
   "jesseklein": "2026-11-09",
   "joezi": "2026-11-16",
   "jonahkest": "2026-12-08",
   "joncasey": "2026-12-01",
   "joshteed": "2026-10-31",
   "jpool": "2026-12-08",
+  "jugurtha": "2026-12-15",
   "kalyascintilla": "2026-11-24",
-  "kapchiz": "2026-12-08",
+  "kapchiz": "2026-12-15",
+  "karolconka": "2026-12-15",
   "kellyboesch": "2026-12-08",
   "keysnkrates": "2026-10-31",
   "khaikhan": "2026-12-08",
@@ -1611,11 +1736,12 @@
   "mashti": "2026-11-02",
   "mathiasduplessy": "2026-11-16",
   "maxtenrom": "2026-11-09",
-  "mcfokus": "2026-12-08",
+  "mcfokus": "2026-12-15",
   "memba": "2026-11-24",
   "mestiza": "2026-11-02",
   "mfinity": "2026-11-24",
   "mindex": "2026-12-01",
+  "mirkoboni": "2026-12-15",
   "mixwell": "2026-11-24",
   "monty": "2026-12-01",
   "moontricks": "2026-11-16",
@@ -1625,14 +1751,17 @@
   "mph": "2026-11-02",
   "mysticstate": "2026-11-02",
   "mythm": "2026-11-09",
+  "nicolacruz": "2026-12-15",
   "nimino": "2026-12-08",
   "nizhoni": "2026-12-01",
   "nueq": "2026-11-09",
   "nyrus": "2026-11-02",
   "olafurarnalds": "2026-11-24",
+  "olivergil": "2026-12-15",
   "omary": "2026-11-16",
   "omergonenhaela": "2026-11-16",
   "omiki": "2026-11-02",
+  "omrismadar": "2026-12-15",
   "orenda": "2026-10-31",
   "orka": "2026-10-31",
   "pablofierro": "2026-12-08",
@@ -1643,7 +1772,8 @@
   "peekaboo": "2026-10-31",
   "peppecitarella": "2026-11-02",
   "pere": "2026-11-24",
-  "peterpower": "2026-12-08",
+  "peterpower": "2026-12-15",
+  "pettra": "2026-12-15",
   "phoria": "2026-11-02",
   "pondora": "2026-10-31",
   "populous": "2026-11-24",
@@ -1654,12 +1784,19 @@
   "ramdass": "2026-11-02",
   "rexalted": "2026-12-08",
   "richardgrey": "2026-11-02",
+  "rishiharshil": "2026-12-15",
+  "risingappalachia": "2026-12-15",
   "rivalconsoles": "2026-12-08",
   "robotkoch": "2026-12-08",
+  "rodrigocuevas": "2026-12-15",
+  "royalphilharmonicorchestra": "2026-12-15",
   "rubychase": "2026-11-02",
   "sabo": "2026-11-24",
   "safar": "2026-11-02",
-  "sateyed": "2026-12-08",
+  "sage808": "2026-12-15",
+  "sagiabitbul": "2026-12-15",
+  "sahale": "2026-12-15",
+  "sateyed": "2026-12-15",
   "saturna": "2026-10-31",
   "savej": "2026-10-31",
   "scottnice": "2026-11-02",
@@ -1668,6 +1805,7 @@
   "shaitsabari": "2026-11-16",
   "shamansdream": "2026-12-08",
   "sharethelight": "2026-11-16",
+  "shrii": "2026-12-15",
   "sicovox": "2026-12-08",
   "silvanodelgado": "2026-12-01",
   "skepta": "2026-12-01",
@@ -1686,6 +1824,7 @@
   "sublab": "2026-11-16",
   "suray": "2026-11-24",
   "swomp": "2026-12-08",
+  "taches": "2026-12-15",
   "tahum": "2026-11-02",
   "tebra": "2026-11-24",
   "templestepproject": "2026-10-31",
@@ -1693,24 +1832,29 @@
   "thegreatmedicineshow": "2026-11-02",
   "thehumanexperience": "2026-10-31",
   "thepolishambassador": "2026-10-31",
+  "thespyfromcairo": "2026-12-15",
   "theviolinsoftheworld": "2026-11-24",
   "thornato": "2026-11-02",
   "timschaufert": "2026-11-09",
   "tinlicker": "2026-11-16",
   "tomenzy": "2026-10-31",
+  "tribaldance": "2026-12-15",
   "trinixremix": "2026-12-01",
+  "tropkillaz": "2026-12-15",
   "tropo": "2026-11-02",
   "troyboi": "2026-10-31",
   "truth": "2026-11-02",
   "twerkaba": "2026-11-16",
   "twolanes": "2026-11-16",
+  "uki": "2026-12-15",
+  "uriatsur": "2026-12-15",
   "vermontbr": "2026-12-01",
   "vesky": "2026-12-08",
   "vicenteamigo": "2026-12-08",
   "visages": "2026-11-09",
   "volo": "2026-12-01",
   "vybeshift": "2026-12-01",
-  "wingz": "2026-12-08",
+  "wingz": "2026-12-15",
   "wreckno": "2026-12-08",
   "yaima": "2026-11-09",
   "yehezkelraz": "2026-11-09",
@@ -1719,7 +1863,7 @@
   "zero": "2026-12-01",
   "zumadionys": "2026-10-31"
  },
- "tag_cursor": 18,
+ "tag_cursor": 0,
  "unsure": {
   "1000names": {
    "date": "2026-12-08",
@@ -1730,6 +1874,11 @@
    "date": "2026-12-01",
    "name": "A$AP Rocky",
    "why": "same-name artist(s) with unrelated genres"
+  },
+  "abba": {
+   "date": "2026-12-15",
+   "name": "ABBA",
+   "why": "already mainstream (follower cap)"
   },
   "absoul": {
    "date": "2026-12-01",
@@ -1771,6 +1920,11 @@
    "name": "Alejandro de Pinedo",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "aliodie": {
+   "date": "2026-12-15",
+   "name": "Alio Die",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "altj": {
    "date": "2026-11-02",
    "name": "alt‐J",
@@ -1789,6 +1943,11 @@
   "angeltears": {
    "date": "2026-11-02",
    "name": "Angel Tears",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "anidifranco": {
+   "date": "2026-12-15",
+   "name": "Ani DiFranco",
    "why": "same-name artist(s) with unrelated genres"
   },
   "anima": {
@@ -1810,6 +1969,11 @@
    "date": "2026-11-24",
    "name": "Anna of the North",
    "why": "already mainstream (follower cap)"
+  },
+  "annemarie": {
+   "date": "2026-12-15",
+   "name": "Anne‐Marie",
+   "why": "same-name artist(s) with unrelated genres"
   },
   "aphextwin": {
    "date": "2026-11-24",
@@ -1836,6 +2000,11 @@
    "name": "Ashley Henry",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "avamax": {
+   "date": "2026-12-15",
+   "name": "Ava Max",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "avicii": {
    "date": "2026-12-01",
    "name": "Avicii",
@@ -1849,6 +2018,16 @@
   "aylanereo": {
    "date": "2026-11-02",
    "name": "Ayla Nereo",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "badbunny": {
+   "date": "2026-12-15",
+   "name": "Bad Bunny",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "bandauo": {
+   "date": "2026-12-15",
+   "name": "Banda Uó",
    "why": "same-name artist(s) with unrelated genres"
   },
   "bas": {
@@ -1881,10 +2060,20 @@
    "name": "Bibio",
    "why": "already mainstream (follower cap)"
   },
+  "billieeilish": {
+   "date": "2026-12-15",
+   "name": "Billie Eilish",
+   "why": "already mainstream (follower cap)"
+  },
   "billieholiday": {
    "date": "2026-12-08",
    "name": "Billie Holiday",
    "why": "same-name artist(s) with unrelated genres"
+  },
+  "blackeyedpeas": {
+   "date": "2026-12-15",
+   "name": "Black Eyed Peas",
+   "why": "already mainstream (follower cap)"
   },
   "blankjones": {
    "date": "2026-12-08",
@@ -1900,6 +2089,11 @@
    "date": "2026-11-24",
    "name": "Boards of Canada",
    "why": "already mainstream (follower cap)"
+  },
+  "bobdylan": {
+   "date": "2026-12-15",
+   "name": "Bob Dylan",
+   "why": "same-name artist(s) with unrelated genres"
   },
   "bobmarley": {
    "date": "2026-11-16",
@@ -1924,6 +2118,11 @@
   "borisbrejcha": {
    "date": "2026-11-24",
    "name": "Boris Brejcha",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "brianeno": {
+   "date": "2026-12-15",
+   "name": "Brian Eno",
    "why": "same-name artist(s) with unrelated genres"
   },
   "brokenchord": {
@@ -1951,10 +2150,20 @@
    "name": "Carbon Based Lifeforms",
    "why": "already mainstream (follower cap)"
   },
+  "cardib": {
+   "date": "2026-12-15",
+   "name": "Cardi B",
+   "why": "already mainstream (follower cap)"
+  },
   "carlabruni": {
    "date": "2026-12-08",
    "name": "Carla Bruni",
    "why": "same-name artist(s) with unrelated genres"
+  },
+  "celerinasoundsystem": {
+   "date": "2026-12-15",
+   "name": "Celerina Sound System",
+   "why": "no exact-name artist on Spotify"
   },
   "cell": {
    "date": "2026-11-16",
@@ -2031,6 +2240,11 @@
    "name": "Crooked Colours",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "croquetclub": {
+   "date": "2026-12-15",
+   "name": "Croquet Club",
+   "why": "no genre tags and no release-name match"
+  },
   "currosavoy": {
    "date": "2026-11-24",
    "name": "Curro Savoy",
@@ -2061,6 +2275,11 @@
    "name": "Datsik",
    "why": "already mainstream (follower cap)"
   },
+  "davidbowie": {
+   "date": "2026-12-15",
+   "name": "David Bowie",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "ddht2021": {
    "date": "2026-11-02",
    "name": "D∆D H∆T 20²1",
@@ -2081,6 +2300,11 @@
    "name": "Debout sur le Zinc",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "demilovato": {
+   "date": "2026-12-15",
+   "name": "Demi Lovato",
+   "why": "already mainstream (follower cap)"
+  },
   "diegoelcigala": {
    "date": "2026-12-08",
    "name": "Diego el Cigala",
@@ -2100,6 +2324,11 @@
    "date": "2026-12-01",
    "name": "Distinkt",
    "why": "no tracks found"
+  },
+  "djchebisabbah": {
+   "date": "2026-12-15",
+   "name": "DJ Cheb i Sabbah",
+   "why": "no exact-name artist on Spotify"
   },
   "djdisc": {
    "date": "2026-11-02",
@@ -2141,6 +2370,21 @@
    "name": "DRS",
    "why": "no exact-name artist on Spotify"
   },
+  "dualipa": {
+   "date": "2026-12-15",
+   "name": "Dua Lipa",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "dudabeat": {
+   "date": "2026-12-15",
+   "name": "DUDA BEAT",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "eccodek": {
+   "date": "2026-12-15",
+   "name": "Eccodek",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "edsheeran": {
    "date": "2026-12-08",
    "name": "Ed Sheeran",
@@ -2150,6 +2394,11 @@
    "date": "2026-11-24",
    "name": "Ekali",
    "why": "same-name artist(s) with unrelated genres"
+  },
+  "elderisland": {
+   "date": "2026-12-15",
+   "name": "Elder Island",
+   "why": "already mainstream (follower cap)"
   },
   "elephantman": {
    "date": "2026-12-08",
@@ -2166,10 +2415,25 @@
    "name": "Elmara",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "eltonjohn": {
+   "date": "2026-12-15",
+   "name": "Elton John",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "emanuellearnone": {
    "date": "2026-12-08",
    "name": "Emanuelle Arnone",
    "why": "no exact-name artist on Spotify"
+  },
+  "erikwollo": {
+   "date": "2026-12-15",
+   "name": "Erik Wøllo",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "ettorestratta": {
+   "date": "2026-12-15",
+   "name": "Ettore Stratta",
+   "why": "no genre tags and no release-name match"
   },
   "evangiia": {
    "date": "2026-11-24",
@@ -2205,6 +2469,11 @@
    "date": "2026-11-16",
    "name": "Fixed Point",
    "why": "no genre tags and no release-name match"
+  },
+  "fleetfoxes": {
+   "date": "2026-12-15",
+   "name": "Fleet Foxes",
+   "why": "same-name artist(s) with unrelated genres"
   },
   "floatingpoints": {
    "date": "2026-12-08",
@@ -2281,6 +2550,11 @@
    "name": "Gilles Peterson’s Havana Cultura Band",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "gloriagroove": {
+   "date": "2026-12-15",
+   "name": "Gloria Groove",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "gogogo": {
    "date": "2026-11-02",
    "name": "gogogo",
@@ -2296,10 +2570,20 @@
    "name": "Gold Panda",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "goodnighttexas": {
+   "date": "2026-12-15",
+   "name": "Goodnight, Texas",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "gorillaz": {
    "date": "2026-12-01",
    "name": "Gorillaz",
    "why": "already mainstream (follower cap)"
+  },
+  "gracepotterthenocturnals": {
+   "date": "2026-12-15",
+   "name": "Grace Potter & the Nocturnals",
+   "why": "same-name artist(s) with unrelated genres"
   },
   "gracielamaria": {
    "date": "2026-12-08",
@@ -2351,6 +2635,26 @@
    "name": "Holger Nielson",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "hollywalker": {
+   "date": "2026-12-15",
+   "name": "Holly Walker",
+   "why": "no genre tags and no release-name match"
+  },
+  "hozier": {
+   "date": "2026-12-15",
+   "name": "Hozier",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "hurrayfortheriffraff": {
+   "date": "2026-12-15",
+   "name": "Hurray for the Riff Raff",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "illesha": {
+   "date": "2026-12-15",
+   "name": "ill‐esha",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "illo": {
    "date": "2026-12-08",
    "name": "il:lo",
@@ -2370,6 +2674,21 @@
    "date": "2026-11-24",
    "name": "Ingo Herrmann",
    "why": "no tracks found"
+  },
+  "ironwine": {
+   "date": "2026-12-15",
+   "name": "Iron & Wine",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "iza": {
+   "date": "2026-12-15",
+   "name": "IZA",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "jaloo": {
+   "date": "2026-12-15",
+   "name": "Jaloo",
+   "why": "same-name artist(s) with unrelated genres"
   },
   "jamiexx": {
    "date": "2026-11-16",
@@ -2406,6 +2725,16 @@
    "name": "John LaMonica",
    "why": "no genre tags and no release-name match"
   },
+  "johnnycash": {
+   "date": "2026-12-15",
+   "name": "Johnny Cash",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "johnwilliams": {
+   "date": "2026-12-15",
+   "name": "John Williams",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "jone": {
    "date": "2026-12-08",
    "name": "J-One",
@@ -2421,6 +2750,11 @@
    "name": "Joséphine Baker",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "joshuaburnside": {
+   "date": "2026-12-15",
+   "name": "Joshua Burnside",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "jovirockwell": {
    "date": "2026-12-08",
    "name": "Jovi Rockwell",
@@ -2431,6 +2765,11 @@
    "name": "Judi Jackson",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "jungle": {
+   "date": "2026-12-15",
+   "name": "Jungle",
+   "why": "already mainstream (follower cap)"
+  },
   "justinbieber": {
    "date": "2026-12-08",
    "name": "Justin Bieber",
@@ -2439,6 +2778,11 @@
   "karpatt": {
    "date": "2026-12-01",
    "name": "Karpatt",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "karunesh": {
+   "date": "2026-12-15",
+   "name": "Karunesh",
    "why": "same-name artist(s) with unrelated genres"
   },
   "kasbo": {
@@ -2454,6 +2798,11 @@
   "keraladust": {
    "date": "2026-11-02",
    "name": "Kerala Dust",
+   "why": "already mainstream (follower cap)"
+  },
+  "kesha": {
+   "date": "2026-12-15",
+   "name": "Kesha",
    "why": "already mainstream (follower cap)"
   },
   "khruangbin": {
@@ -2501,9 +2850,19 @@
    "name": "Krewella",
    "why": "already mainstream (follower cap)"
   },
+  "kurup": {
+   "date": "2026-12-15",
+   "name": "Kurup",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "kwesi": {
    "date": "2026-11-16",
    "name": "Kwesi",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "ladygaga": {
+   "date": "2026-12-15",
+   "name": "Lady Gaga",
    "why": "same-name artist(s) with unrelated genres"
   },
   "lambert": {
@@ -2531,6 +2890,21 @@
    "name": "Laszlo",
    "why": "no tracks found"
   },
+  "lauramarling": {
+   "date": "2026-12-15",
+   "name": "Laura Marling",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "laurenceguy": {
+   "date": "2026-12-15",
+   "name": "Laurence Guy",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "ledzeppelin": {
+   "date": "2026-12-15",
+   "name": "Led Zeppelin",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "leisure": {
    "date": "2026-11-24",
    "name": "LEISURE",
@@ -2540,6 +2914,11 @@
    "date": "2026-12-01",
    "name": "Leo Napier",
    "why": "no genre tags and no release-name match"
+  },
+  "leonvynehall": {
+   "date": "2026-12-15",
+   "name": "Leon Vynehall",
+   "why": "same-name artist(s) with unrelated genres"
   },
   "lesogresdebarback": {
    "date": "2026-12-01",
@@ -2555,6 +2934,16 @@
    "date": "2026-12-01",
    "name": "Les Wriggles",
    "why": "same-name artist(s) with unrelated genres"
+  },
+  "liaclark": {
+   "date": "2026-12-15",
+   "name": "Lia Clark",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "lilaina": {
+   "date": "2026-12-15",
+   "name": "Lilaina",
+   "why": "no genre tags and no release-name match"
   },
   "liluzivert": {
    "date": "2026-12-01",
@@ -2581,6 +2970,11 @@
    "name": "Li Saumet",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "littledragon": {
+   "date": "2026-12-15",
+   "name": "Little Dragon",
+   "why": "already mainstream (follower cap)"
+  },
   "lorn": {
    "date": "2026-12-08",
    "name": "LORN",
@@ -2594,6 +2988,11 @@
   "louisarmstrong": {
    "date": "2026-12-08",
    "name": "Louis Armstrong",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "lucette": {
+   "date": "2026-12-15",
+   "name": "Lucette",
    "why": "same-name artist(s) with unrelated genres"
   },
   "lulurouge": {
@@ -2616,10 +3015,20 @@
    "name": "Madeon",
    "why": "already mainstream (follower cap)"
   },
+  "maluma": {
+   "date": "2026-12-15",
+   "name": "Maluma",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "maneeshdemoor": {
    "date": "2026-11-02",
    "name": "Maneesh de Moor",
    "why": "same-name artist(s) with unrelated genres"
+  },
+  "mariboustate": {
+   "date": "2026-12-15",
+   "name": "Maribou State",
+   "why": "already mainstream (follower cap)"
   },
   "mariecherrier": {
    "date": "2026-12-01",
@@ -2651,9 +3060,19 @@
    "name": "Mazed",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "mccarol": {
+   "date": "2026-12-15",
+   "name": "MC Carol",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "medasin": {
    "date": "2026-11-24",
    "name": "Medasin",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "metallica": {
+   "date": "2026-12-15",
+   "name": "Metallica",
    "why": "same-name artist(s) with unrelated genres"
   },
   "metameat": {
@@ -2741,9 +3160,19 @@
    "name": "Nielson",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "nightmaresonwax": {
+   "date": "2026-12-15",
+   "name": "Nightmares on Wax",
+   "why": "already mainstream (follower cap)"
+  },
   "nilsfrahm": {
    "date": "2026-11-24",
    "name": "Nils Frahm",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "nitinsawhney": {
+   "date": "2026-12-15",
+   "name": "Nitin Sawhney",
    "why": "same-name artist(s) with unrelated genres"
   },
   "nixiwaka": {
@@ -2760,6 +3189,11 @@
    "date": "2026-11-02",
    "name": "No. Side - Music",
    "why": "no exact-name artist on Spotify"
+  },
+  "numina": {
+   "date": "2026-12-15",
+   "name": "Numina",
+   "why": "same-name artist(s) with unrelated genres"
   },
   "nyla": {
    "date": "2026-12-08",
@@ -2786,6 +3220,11 @@
    "name": "Original Paris Swing",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "pabllovittar": {
+   "date": "2026-12-15",
+   "name": "Pabllo Vittar",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "pacodelucia": {
    "date": "2026-12-08",
    "name": "Paco de Lucía",
@@ -2799,6 +3238,11 @@
   "panamerican": {
    "date": "2026-11-02",
    "name": "Pan•American",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "paperbird": {
+   "date": "2026-12-15",
+   "name": "Paper Bird",
    "why": "same-name artist(s) with unrelated genres"
   },
   "paveldovgal": {
@@ -2826,6 +3270,11 @@
    "name": "Philth",
    "why": "no tracks found"
   },
+  "pinkfloyd": {
+   "date": "2026-12-15",
+   "name": "Pink Floyd",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "plaid": {
    "date": "2026-12-08",
    "name": "Plaid",
@@ -2845,6 +3294,16 @@
    "date": "2026-12-08",
    "name": "Portable Morla",
    "why": "no genre tags and no release-name match"
+  },
+  "portishead": {
+   "date": "2026-12-15",
+   "name": "Portishead",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "postmalone": {
+   "date": "2026-12-15",
+   "name": "Post Malone",
+   "why": "same-name artist(s) with unrelated genres"
   },
   "prettylights": {
    "date": "2026-11-16",
@@ -2886,9 +3345,24 @@
    "name": "Red Hot Chili Peppers",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "rem": {
+   "date": "2026-12-15",
+   "name": "R.E.M.",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "rickyranking": {
    "date": "2026-12-01",
    "name": "Ricky Ranking",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "rihanna": {
+   "date": "2026-12-15",
+   "name": "Rihanna",
+   "why": "already mainstream (follower cap)"
+  },
+  "rinconsapiencia": {
+   "date": "2026-12-15",
+   "name": "Rincon Sapiência",
    "why": "same-name artist(s) with unrelated genres"
   },
   "rlgrime": {
@@ -2901,6 +3375,11 @@
    "name": "Robotaki",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "romare": {
+   "date": "2026-12-15",
+   "name": "Romare",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "romuagullo": {
    "date": "2026-11-24",
    "name": "Romu Agulló",
@@ -2909,6 +3388,11 @@
   "romy": {
    "date": "2026-11-16",
    "name": "Romy",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "rossfromfriends": {
+   "date": "2026-12-15",
+   "name": "Ross From Friends",
    "why": "same-name artist(s) with unrelated genres"
   },
   "ruedusoleil": {
@@ -2939,6 +3423,11 @@
   "shaggy": {
    "date": "2026-12-08",
    "name": "Shaggy",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "shakira": {
+   "date": "2026-12-15",
+   "name": "Shakira",
    "why": "same-name artist(s) with unrelated genres"
   },
   "shantel": {
@@ -3031,6 +3520,11 @@
    "name": "Steve Chard Whitedove (OmInNation)",
    "why": "no exact-name artist on Spotify"
   },
+  "steveearle": {
+   "date": "2026-12-15",
+   "name": "Steve Earle",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "sting": {
    "date": "2026-12-08",
    "name": "Sting",
@@ -3071,6 +3565,11 @@
    "name": "Tambura Rasa",
    "why": "no genre tags and no release-name match"
   },
+  "tanyasanchez": {
+   "date": "2026-12-15",
+   "name": "Tanya Sánchez",
+   "why": "no genre tags and no release-name match"
+  },
   "tarrusriley": {
    "date": "2026-12-08",
    "name": "Tarrus Riley",
@@ -3106,6 +3605,16 @@
    "name": "The Bahama Soul Club",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "thebeachboys": {
+   "date": "2026-12-15",
+   "name": "The Beach Boys",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "thebeatles": {
+   "date": "2026-12-15",
+   "name": "The Beatles",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "theblaze": {
    "date": "2026-11-24",
    "name": "The Blaze",
@@ -3126,6 +3635,16 @@
    "name": "The Floozies",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "thehenrygirls": {
+   "date": "2026-12-15",
+   "name": "The Henry Girls",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "thelumineers": {
+   "date": "2026-12-15",
+   "name": "The Lumineers",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "themouseoutfit": {
    "date": "2026-12-01",
    "name": "The Mouse Outfit",
@@ -3134,6 +3653,11 @@
   "thepianoguys": {
    "date": "2026-11-09",
    "name": "The Piano Guys",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "therollingstones": {
+   "date": "2026-12-15",
+   "name": "The Rolling Stones",
    "why": "same-name artist(s) with unrelated genres"
   },
   "therosenbergtrio": {
@@ -3171,6 +3695,11 @@
    "name": "Tippa Irie",
    "why": "same-name artist(s) with unrelated genres"
   },
+  "tjrehmi": {
+   "date": "2026-12-15",
+   "name": "TJ Rehmi",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "tommisch": {
    "date": "2026-12-01",
    "name": "Tom Misch",
@@ -3186,6 +3715,16 @@
    "name": "Tosca",
    "why": "already mainstream (follower cap)"
   },
+  "townesvanzandt": {
+   "date": "2026-12-15",
+   "name": "Townes Van Zandt",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "trampledbyturtles": {
+   "date": "2026-12-15",
+   "name": "Trampled by Turtles",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "travisscott": {
    "date": "2026-12-01",
    "name": "Travis Scott",
@@ -3196,6 +3735,16 @@
    "name": "Tremendo",
    "why": "no tracks found"
   },
+  "troyesivan": {
+   "date": "2026-12-15",
+   "name": "Troye Sivan",
+   "why": "already mainstream (follower cap)"
+  },
+  "tuty": {
+   "date": "2026-12-15",
+   "name": "Tuty",
+   "why": "same-name artist(s) with unrelated genres"
+  },
   "tycho": {
    "date": "2026-11-16",
    "name": "Tycho",
@@ -3204,6 +3753,11 @@
   "tylerthecreator": {
    "date": "2026-12-01",
    "name": "Tyler, The Creator",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "u2": {
+   "date": "2026-12-15",
+   "name": "U2",
    "why": "same-name artist(s) with unrelated genres"
   },
   "unquote": {
@@ -3219,6 +3773,11 @@
   "verbt": {
    "date": "2026-12-01",
    "name": "Verb T",
+   "why": "same-name artist(s) with unrelated genres"
+  },
+  "virunis": {
+   "date": "2026-12-15",
+   "name": "Vir Unis",
    "why": "same-name artist(s) with unrelated genres"
   },
   "weval": {
